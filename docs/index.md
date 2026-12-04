@@ -1,17 +1,26 @@
-<div class="eyebrow">BURNAMENT / MODEL REPOSITORY TEMPLATE</div>
+<div class="eyebrow">BURNAMENT / PHOENIX RAPIDFIRE</div>
 
-# Different fire models.<br>Shared evidence.
+# PHOENIX RapidFire
 
-Compare how simulated fires grow, one perimeter at a time. This repository connects
-model-specific computation to a common record of inputs, geometry and reproducibility.
+**Empirical bushfire characterisation.** PHOENIX RapidFire integrates Australian bushfire knowledge with spatial fuel, weather and terrain information to simulate fire development and associated characteristics. Its development is associated with the University of Melbourne and Bushfire CRC.
 
-[Run the example](getting-started.md){ .md-button .md-button--primary }
-[Read the contract](contract.md){ .md-button }
+[Model guide](model.md){ .md-button .md-button--primary }
+[Research & citations](literature.md){ .md-button }
 
-!!! info "Template status · synthetic demonstration"
-    No fire simulator or real observations are bundled. Example polygons demonstrate
-    the pipeline; they do not measure model skill. Cloud execution and lake uploads
-    require configuration in each model repository.
+## How this model works
+
+The technical reference describes a continuous, dynamic, empirically based fire-characterisation system, including fire spread and configurable ember, convection and suppression processes.
+
+**Comparison context.** Version-specific conceptual and empirical components require explicit configuration. Suppression and spotting can change growth materially; disclose whether they are active rather than assuming a universal baseline.
+
+[Upstream documentation and software](model.md#authoritative-starting-points)
+
+!!! info "Integration status · shared tools ready"
+    This is the Burnament model integration repository, separate from upstream
+    PHOENIX RapidFire. Native simulator execution is not implemented here. The example below
+    uses synthetic polygons and does not measure PHOENIX RapidFire skill.
+
+[Run the contract example](getting-started.md) · [Read the shared contract](contract.md)
 
 ## From inputs to comparison
 
@@ -35,7 +44,7 @@ model-specific computation to a common record of inputs, geometry and reproducib
 
 </div>
 
-## A visible chain of evidence
+## Synthetic interchange demonstration
 
 The demonstration grows a square from 100 to 300 metres on a side. Its area increases
 from 10,000 to 90,000 m² while its perimeter increases from 400 to 1,200 m.
@@ -51,4 +60,4 @@ The shared layer produces comparable metrics and a provenance-preserving bundle.
 The tournament analysis must also match scenario, observation time, resolution and
 measurement conventions before drawing conclusions.
 
-[Set up a model repository](getting-started.md) · [Data lake and operations](operations.md)
+[Set up this model integration](getting-started.md) · [Data lake and operations](operations.md)
